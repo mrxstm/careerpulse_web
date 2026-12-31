@@ -1,26 +1,24 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --color-page: #111317;
+  --color-card: #1a1c20;
+  --color-field: #1e2024;
+  --color-line: #333539;
+  --color-muted: #c5c7c8;
+  --color-placeholder: #948e9d;
+  --color-accent: #cebdff;
+  --font-heading: var(--font-geist-sans);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-page);
+  color: #e2e2e8;
+  color-scheme: dark;
+}
+
+@media (max-height: 700px) {
+  .auth-card {
+    zoom: 0.85;
+  }
 }
